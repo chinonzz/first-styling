@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#MENU:checked ~ ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: fixed;
+  background-color: #2a8e9e;
+  gap: 50px;
+  left: 0px;
+  top: 60px;
+  bottom: 0px;
+  right: 50%;
+  /* z-index: 0.1; */
+  padding: 10px;
+  color: whitesmoke;
+}
+
+#MENU:checked ~ ul li {
+  margin: 15px 0;
+  color: white;
+}
+
+.mainsection1img {
+  background-image: url(/src/imges/bg.jpg);
+  height: 80vh;
+  background-position: right;
+  background-size: cover;
+  height: 750px;
+  width: 100%;
+}
+
+/* img {
+  background-image: url(/src/imges/julio.jpg);
+  height: 150px;
+  background-size: cover;
+  width: 250px;
+} */
+
+
+
+
+
+
