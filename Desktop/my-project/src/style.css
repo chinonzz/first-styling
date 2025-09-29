@@ -24,7 +24,7 @@
 }
 
 .mainsection1img {
-  background-image: url(/src/imges/bg.jpg);
+  background-image: url(./images/bg.jpg);
   height: 80vh;
   background-position: right;
   background-size: cover;
